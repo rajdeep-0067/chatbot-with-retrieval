@@ -1,0 +1,39 @@
+# Git Ignore Configuration
+
+# Virtual Environments
+backend/.venv/
+.venv/
+ENV/
+env/
+venv/
+
+# Python Cache and Compilations
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node Dependencies & Builds
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Local Configurations & Secrets
+.env
+.env*.local
+
+# Local Data & Indexes (Runtime Databases)
+data/
+uploads/
+
+# IDE/Editor configs
+.vscode/
+.idea/
+argv.json
+extensions/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
